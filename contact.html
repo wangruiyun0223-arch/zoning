@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Contact - John Doe</title>
+</head>
+<body>
+   <div class="container">
+       <header role="banner">
+           <h1>John Doe</h1>
+           <p class="subtitle">Étudiant DUT MMI</p>
+       </header>
+      
+       <main role="main">
+           <section class="contact-section" aria-labelledby="contact-title">
+               <h2 id="contact-title">Me Contacter</h2>
+              
+               <form class="contact-form" role="form" action="#" method="post">
+                   <div class="form-group">
+                       <label for="name">Votre nom</label>
+                       <input type="text" id="name" name="name">
+                   </div>
+                  
+                   <div class="form-group">
+                       <label for="email">Votre email</label>
+                       <input type="email" id="email" name="email">
+                   </div>
+                  
+                   <div class="form-group">
+                       <label for="message">Votre message</label>
+                       <textarea id="message" name="message"></textarea>
+                   </div>
+                  
+                   <button type="submit" class="submit-btn">Envoyer le message</button>
+               </form>
+              
+               <div class="telephone">
+                   <h3>Autres moyens de contact</h3>
+                   <p>Téléphone : <a href="tel:+33123456789" class="phone-link">+33 1 23 45 67 89</a></p>
+               </div>
+           </section>
+       </main>
+   </div>
+</body>
+</html>
